@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Quiz Form</h1>
+
+    <form id="quiz-form" class="quiz-form">
+      <div class="question-card">
+        <p class="question">1. What does HTML stand for?</p>
+        <label><input type="radio" name="q1" value="a" /> Hyper Text Markup Language</label>
+        <label><input type="radio" name="q1" value="b" /> High Transfer Machine Language</label>
+        <label><input type="radio" name="q1" value="c" /> Hyper Tool Multi Language</label>
+      </div>
+
+      <div class="question-card">
+        <p class="question">2. Which language is used for styling web pages?</p>
+        <label><input type="radio" name="q2" value="a" /> HTML</label>
+        <label><input type="radio" name="q2" value="b" /> CSS</label>
+        <label><input type="radio" name="q2" value="c" /> Python</label>
+      </div>
+
+      <div class="question-card">
+        <p class="question">3. Which language is commonly used to make web pages interactive?</p>
+        <label><input type="radio" name="q3" value="a" /> SQL</label>
+        <label><input type="radio" name="q3" value="b" /> Java</label>
+        <label><input type="radio" name="q3" value="c" /> JavaScript</label>
+      </div>
+
+      <button type="submit">Submit Quiz</button>
+    </form>
+
+    <div id="result" class="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
